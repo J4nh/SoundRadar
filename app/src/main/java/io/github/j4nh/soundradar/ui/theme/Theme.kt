@@ -1,4 +1,4 @@
-package com.example.soundradar.ui.theme
+package io.github.j4nh.soundradar.ui.theme
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme

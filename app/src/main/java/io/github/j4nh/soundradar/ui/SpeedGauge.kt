@@ -1,4 +1,4 @@
-package com.example.soundradar.ui
+package io.github.j4nh.soundradar.ui
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.FastOutSlowInEasing
@@ -25,13 +25,13 @@ import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.soundradar.Status
-import com.example.soundradar.dsp.Measurement
-import com.example.soundradar.ui.theme.Accent
-import com.example.soundradar.ui.theme.CapsLabelStyle
-import com.example.soundradar.ui.theme.SpeedNumberStyle
-import com.example.soundradar.ui.theme.SurfaceHigh
-import com.example.soundradar.ui.theme.TextMuted
+import io.github.j4nh.soundradar.Status
+import io.github.j4nh.soundradar.dsp.Measurement
+import io.github.j4nh.soundradar.ui.theme.Accent
+import io.github.j4nh.soundradar.ui.theme.CapsLabelStyle
+import io.github.j4nh.soundradar.ui.theme.SpeedNumberStyle
+import io.github.j4nh.soundradar.ui.theme.SurfaceHigh
+import io.github.j4nh.soundradar.ui.theme.TextMuted
 import kotlin.math.cos
 import kotlin.math.min
 import kotlin.math.sin

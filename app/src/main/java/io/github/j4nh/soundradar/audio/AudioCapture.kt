@@ -1,4 +1,4 @@
-package com.example.soundradar.audio
+package io.github.j4nh.soundradar.audio
 
 import android.annotation.SuppressLint
 import android.content.Context

@@ -1,12 +1,12 @@
-package com.example.soundradar.ui
+package io.github.j4nh.soundradar.ui
 
 import androidx.compose.ui.graphics.Color
-import com.example.soundradar.Status
-import com.example.soundradar.dsp.Measurement
-import com.example.soundradar.ui.theme.StatusCooling
-import com.example.soundradar.ui.theme.StatusIdle
-import com.example.soundradar.ui.theme.StatusReady
-import com.example.soundradar.ui.theme.StatusWaiting
+import io.github.j4nh.soundradar.Status
+import io.github.j4nh.soundradar.dsp.Measurement
+import io.github.j4nh.soundradar.ui.theme.StatusCooling
+import io.github.j4nh.soundradar.ui.theme.StatusIdle
+import io.github.j4nh.soundradar.ui.theme.StatusReady
+import io.github.j4nh.soundradar.ui.theme.StatusWaiting
 import java.util.Locale
 
 internal fun statusColor(status: Status): Color = when (status) {

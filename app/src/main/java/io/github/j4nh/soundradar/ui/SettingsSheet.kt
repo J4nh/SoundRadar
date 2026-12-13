@@ -1,4 +1,4 @@
-package com.example.soundradar.ui
+package io.github.j4nh.soundradar.ui
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -37,17 +37,17 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
-import com.example.soundradar.MainViewModel
-import com.example.soundradar.R
-import com.example.soundradar.UiState
-import com.example.soundradar.ui.theme.Accent
-import com.example.soundradar.ui.theme.CapsLabelStyle
-import com.example.soundradar.ui.theme.Outline
-import com.example.soundradar.ui.theme.StatusReady
-import com.example.soundradar.ui.theme.Surface
-import com.example.soundradar.ui.theme.SurfaceHigh
-import com.example.soundradar.ui.theme.TextMuted
-import com.example.soundradar.ui.theme.TextPrimary
+import io.github.j4nh.soundradar.MainViewModel
+import io.github.j4nh.soundradar.R
+import io.github.j4nh.soundradar.UiState
+import io.github.j4nh.soundradar.ui.theme.Accent
+import io.github.j4nh.soundradar.ui.theme.CapsLabelStyle
+import io.github.j4nh.soundradar.ui.theme.Outline
+import io.github.j4nh.soundradar.ui.theme.StatusReady
+import io.github.j4nh.soundradar.ui.theme.Surface
+import io.github.j4nh.soundradar.ui.theme.SurfaceHigh
+import io.github.j4nh.soundradar.ui.theme.TextMuted
+import io.github.j4nh.soundradar.ui.theme.TextPrimary
 import kotlin.math.roundToInt
 
 @OptIn(ExperimentalMaterial3Api::class)

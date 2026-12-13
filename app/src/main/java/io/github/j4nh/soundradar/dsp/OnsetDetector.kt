@@ -1,4 +1,4 @@
-package com.example.soundradar.dsp
+package io.github.j4nh.soundradar.dsp
 
 import kotlin.math.abs
 import kotlin.math.max

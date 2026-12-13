@@ -1,4 +1,4 @@
-package com.example.soundradar.audio
+package io.github.j4nh.soundradar.audio
 
 /** Keeps the most recent [capacity] samples, addressed by absolute sample index. Thread-safe. */
 class SampleRingBuffer(private val capacity: Int) {

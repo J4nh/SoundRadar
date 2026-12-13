@@ -74,7 +74,7 @@ The audio pipeline:
 ## Project structure
 
 ```
-app/src/main/java/com/example/soundradar/
+app/src/main/java/io/github/j4nh/soundradar/
   dsp/HighPassFilter.kt    biquad high-pass filter
   dsp/OnsetDetector.kt     streaming impact detector
   dsp/HitPairMatcher.kt    pairs hit + wall sounds into measurements
@@ -112,3 +112,7 @@ minimum Android version is 7.0 (API 24).
 - The phone must be near the midpoint; an off-center phone adds a timing error of
   (offset × 2) / 343 m/s.
 - The flight path is assumed to be a straight line of the entered distance.
+
+## License
+
+[MIT](LICENSE)

@@ -1,4 +1,4 @@
-package com.example.soundradar.ui
+package io.github.j4nh.soundradar.ui
 
 import android.app.Activity
 import androidx.activity.compose.BackHandler
@@ -38,14 +38,14 @@ import androidx.compose.ui.unit.sp
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
-import com.example.soundradar.R
-import com.example.soundradar.Status
-import com.example.soundradar.UiState
-import com.example.soundradar.ui.theme.Background
-import com.example.soundradar.ui.theme.CapsLabelStyle
-import com.example.soundradar.ui.theme.SpeedNumberStyle
-import com.example.soundradar.ui.theme.TextMuted
-import com.example.soundradar.ui.theme.TextPrimary
+import io.github.j4nh.soundradar.R
+import io.github.j4nh.soundradar.Status
+import io.github.j4nh.soundradar.UiState
+import io.github.j4nh.soundradar.ui.theme.Background
+import io.github.j4nh.soundradar.ui.theme.CapsLabelStyle
+import io.github.j4nh.soundradar.ui.theme.SpeedNumberStyle
+import io.github.j4nh.soundradar.ui.theme.TextMuted
+import io.github.j4nh.soundradar.ui.theme.TextPrimary
 
 /** Only the speed, as large as the screen allows, for reading from a distance. */
 @Composable

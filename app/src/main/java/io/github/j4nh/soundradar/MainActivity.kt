@@ -1,11 +1,11 @@
-package com.example.soundradar
+package io.github.j4nh.soundradar
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import com.example.soundradar.ui.MeasureScreen
-import com.example.soundradar.ui.theme.SoundRadarTheme
+import io.github.j4nh.soundradar.ui.MeasureScreen
+import io.github.j4nh.soundradar.ui.theme.SoundRadarTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

@@ -1,4 +1,4 @@
-package com.example.soundradar.ui
+package io.github.j4nh.soundradar.ui
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.RepeatMode
@@ -51,22 +51,22 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.soundradar.R
-import com.example.soundradar.Status
-import com.example.soundradar.Waveform
-import com.example.soundradar.dsp.Measurement
-import com.example.soundradar.ui.theme.Accent
-import com.example.soundradar.ui.theme.CapsLabelStyle
-import com.example.soundradar.ui.theme.Danger
-import com.example.soundradar.ui.theme.OnAccent
-import com.example.soundradar.ui.theme.Outline
-import com.example.soundradar.ui.theme.SpeedNumberStyle
-import com.example.soundradar.ui.theme.StatusCooling
-import com.example.soundradar.ui.theme.StatusReady
-import com.example.soundradar.ui.theme.StatusWaiting
-import com.example.soundradar.ui.theme.Surface as SurfaceColor
-import com.example.soundradar.ui.theme.TextMuted
-import com.example.soundradar.ui.theme.TextPrimary
+import io.github.j4nh.soundradar.R
+import io.github.j4nh.soundradar.Status
+import io.github.j4nh.soundradar.Waveform
+import io.github.j4nh.soundradar.dsp.Measurement
+import io.github.j4nh.soundradar.ui.theme.Accent
+import io.github.j4nh.soundradar.ui.theme.CapsLabelStyle
+import io.github.j4nh.soundradar.ui.theme.Danger
+import io.github.j4nh.soundradar.ui.theme.OnAccent
+import io.github.j4nh.soundradar.ui.theme.Outline
+import io.github.j4nh.soundradar.ui.theme.SpeedNumberStyle
+import io.github.j4nh.soundradar.ui.theme.StatusCooling
+import io.github.j4nh.soundradar.ui.theme.StatusReady
+import io.github.j4nh.soundradar.ui.theme.StatusWaiting
+import io.github.j4nh.soundradar.ui.theme.Surface as SurfaceColor
+import io.github.j4nh.soundradar.ui.theme.TextMuted
+import io.github.j4nh.soundradar.ui.theme.TextPrimary
 
 private val CardShape = RoundedCornerShape(20.dp)
 

@@ -1,4 +1,4 @@
-package com.example.soundradar.dsp
+package io.github.j4nh.soundradar.dsp
 
 data class Measurement(
     val hitSample: Long,

@@ -1,4 +1,4 @@
-package com.example.soundradar.ui
+package io.github.j4nh.soundradar.ui
 
 import android.Manifest
 import android.app.Activity
@@ -45,10 +45,10 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.example.soundradar.MainViewModel
-import com.example.soundradar.R
-import com.example.soundradar.Status
-import com.example.soundradar.ui.theme.TextMuted
+import io.github.j4nh.soundradar.MainViewModel
+import io.github.j4nh.soundradar.R
+import io.github.j4nh.soundradar.Status
+import io.github.j4nh.soundradar.ui.theme.TextMuted
 
 @Composable
 fun MeasureScreen(vm: MainViewModel = viewModel()) {

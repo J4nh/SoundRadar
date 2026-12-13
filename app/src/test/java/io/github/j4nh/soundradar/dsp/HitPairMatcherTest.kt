@@ -1,4 +1,4 @@
-package com.example.soundradar.dsp
+package io.github.j4nh.soundradar.dsp
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

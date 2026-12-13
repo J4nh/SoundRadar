@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.soundradar"
+    namespace = "io.github.j4nh.soundradar"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.soundradar"
+        applicationId = "io.github.j4nh.soundradar"
         minSdk = 24
         targetSdk = 37
         versionCode = 1

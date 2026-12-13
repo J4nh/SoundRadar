@@ -1,17 +1,17 @@
-package com.example.soundradar
+package io.github.j4nh.soundradar
 
 import android.app.Application
 import android.content.Context
 import androidx.core.content.edit
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.soundradar.audio.AudioCapture
-import com.example.soundradar.audio.SampleRingBuffer
-import com.example.soundradar.dsp.HighPassFilter
-import com.example.soundradar.dsp.HitPairMatcher
-import com.example.soundradar.dsp.MatchEvent
-import com.example.soundradar.dsp.Measurement
-import com.example.soundradar.dsp.OnsetDetector
+import io.github.j4nh.soundradar.audio.AudioCapture
+import io.github.j4nh.soundradar.audio.SampleRingBuffer
+import io.github.j4nh.soundradar.dsp.HighPassFilter
+import io.github.j4nh.soundradar.dsp.HitPairMatcher
+import io.github.j4nh.soundradar.dsp.MatchEvent
+import io.github.j4nh.soundradar.dsp.Measurement
+import io.github.j4nh.soundradar.dsp.OnsetDetector
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
