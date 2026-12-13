@@ -7,7 +7,6 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.soundradar.audio.AudioCapture
 import com.example.soundradar.audio.SampleRingBuffer
-import com.example.soundradar.audio.WavWriter
 import com.example.soundradar.dsp.HighPassFilter
 import com.example.soundradar.dsp.HitPairMatcher
 import com.example.soundradar.dsp.MatchEvent
@@ -21,11 +20,6 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.withContext
-import java.io.File
-import java.text.SimpleDateFormat
-import java.util.Date
-import java.util.Locale
 import kotlin.math.abs
 import kotlin.math.log10
 import kotlin.math.max
@@ -188,7 +182,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
                 it.copy(
                     status = if (matcher.cooldownSeconds > 0) Status.CoolingDown else Status.Listening,
                     last = event.measurement,
-                    history = (listOf(event.measurement) + it.history).take(20),
+                    history = (listOf(event.measurement) + it.history).take(MAX_HISTORY),
                 )
             }
         }
@@ -223,28 +217,11 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         )
     }
 
-    /** Saves the last 10 seconds of raw audio as a WAV file for offline analysis. */
-    fun saveClip() {
-        viewModelScope.launch {
-            val message = withContext(Dispatchers.IO) {
-                val end = ring.endIndex
-                val samples = ring.read(end - sampleRate * 10L, end)
-                if (samples.isEmpty()) return@withContext "Nothing recorded yet"
-                val dir = getApplication<Application>().getExternalFilesDir(null)
-                    ?: return@withContext "Storage not available"
-                val name = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(Date())
-                val file = File(dir, "soundradar_$name.wav")
-                WavWriter.write(file, samples, sampleRate)
-                "Saved ${file.name}"
-            }
-            _state.update { it.copy(message = message) }
-        }
-    }
-
     private companion object {
         const val KEY_DISTANCE = "distance"
         const val KEY_THRESHOLD = "thresholdDb"
         const val KEY_MAX_SPEED = "maxSpeedKmh"
         const val KEY_COOLDOWN = "cooldownSeconds"
+        const val MAX_HISTORY = 100 // in memory only; cleared when the app closes
     }
 }

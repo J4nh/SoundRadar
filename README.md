@@ -4,19 +4,28 @@ Android app that measures the speed of a ball from sound. Hit a ball (e.g. a vol
 wall: the app hears the hit and the wall impact, measures the time between them and shows the
 speed.
 
-> **Status:** working prototype. Detection is tested with synthetic sounds and table taps;
-> real-world tuning with actual ball hits is still to come.
+Checked side by side with a radar gun made for measuring ball speed: the readings matched
+almost exactly.
+
+## Screenshots
+
+| Ready to measure | Session stats | Settings | Fullscreen |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/main.png" width="200" alt="Main screen with speed gauge, ready to measure"> | <img src="docs/screenshots/stats.png" width="200" alt="Best and average speed, waveform of the last measurement and history"> | <img src="docs/screenshots/settings.png" width="200" alt="Settings sheet with distance and sliders"> | <img src="docs/screenshots/fullscreen.png" width="200" alt="Fullscreen speed readout"> |
+
+<img src="docs/screenshots/fullscreen-landscape.png" width="600" alt="Fullscreen speed readout in landscape">
 
 ## How to use
 
-1. Measure the distance from the hitting spot to the wall and enter it in the app.
+1. Measure the distance from the hitting spot to the wall and enter it in the app (tap the
+   distance card or the ⚙ settings button).
 2. Place the phone **halfway between the hitter and the wall**.
-3. Press **Start**. The speed box turns green when the app is ready for a hit.
-4. Hit the ball. The speed appears after the wall impact, in km/h and m/s.
+3. Press **Start**. The gauge and status turn green when the app is ready for a hit.
+4. Hit the ball. The speed appears after the wall impact, in km/h and m/s, together with the
+   session's best and average speed.
 
-Use **Fullscreen** to show only the speed in large text (works in portrait and landscape).
-**Save clip** stores the last 10 seconds of audio as a WAV file in the app's external files
-directory (`Android/data/com.example.soundradar/files/`) for later analysis.
+Use the **fullscreen** button to show only the speed in huge text (works in portrait and
+landscape), readable from across the court.
 
 ### Settings
 
@@ -28,6 +37,13 @@ directory (`Android/data/com.example.soundradar/files/`) for later analysis.
 | Pause after measurement | Ignores all sounds for this long after each measurement, e.g. the ball's return bounce. |
 
 Settings are remembered between app restarts.
+
+## Privacy
+
+- The only permission is the **microphone**. The app has no internet access.
+- Audio is processed live in memory and is **never recorded, saved or sent anywhere**.
+- The only thing stored on the phone is the four settings values above. Measurements are
+  kept in memory only and disappear when the app is closed. App backup is disabled.
 
 ## How it works
 
@@ -63,9 +79,14 @@ app/src/main/java/com/example/soundradar/
   dsp/OnsetDetector.kt     streaming impact detector
   dsp/HitPairMatcher.kt    pairs hit + wall sounds into measurements
   audio/AudioCapture.kt    microphone input
-  audio/SampleRingBuffer.kt, audio/WavWriter.kt
+  audio/SampleRingBuffer.kt  short in-memory audio history (for the waveform view)
   MainViewModel.kt         wires audio → detection → UI state; persists settings
-  ui/MeasureScreen.kt      Compose UI (main screen + fullscreen)
+  ui/MeasureScreen.kt      main screen and permission handling
+  ui/SpeedGauge.kt         speedometer readout
+  ui/SettingsSheet.kt      settings bottom sheet
+  ui/FullscreenSpeed.kt    fullscreen speed view
+  ui/Components.kt         status pill, level meter, stats, waveform, history
+  ui/theme/                dark color palette and typography
 app/src/test/.../dsp/      unit tests with synthetic impacts, echoes and footsteps
 ```
 
