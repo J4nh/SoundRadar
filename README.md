@@ -7,6 +7,8 @@ speed.
 Checked side by side with a radar gun made for measuring ball speed: the readings matched
 almost exactly.
 
+<img src="docs/demo.gif" width="800" alt="Animation: the hit sound reaches the phone halfway to the wall and starts the timer, the wall impact sound stops it, and the phone shows the speed">
+
 ## Screenshots
 
 | Ready to measure | Session stats | Settings | Fullscreen |
