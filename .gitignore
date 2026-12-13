@@ -17,3 +17,8 @@ local.properties
 # Kotlin compiler caches
 .kotlin
 /.idea/deploymentTargetSelector.xml
+
+# Release signing (never commit)
+keystore.properties
+*.jks
+*.keystore

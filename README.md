@@ -15,7 +15,12 @@ almost exactly.
 |:---:|:---:|:---:|:---:|
 | <img src="docs/screenshots/main.png" width="200" alt="Main screen with speed gauge, ready to measure"> | <img src="docs/screenshots/stats.png" width="200" alt="Best and average speed, waveform of the last measurement and history"> | <img src="docs/screenshots/settings.png" width="200" alt="Settings sheet with distance and sliders"> | <img src="docs/screenshots/fullscreen.png" width="200" alt="Fullscreen speed readout"> |
 
-<img src="docs/screenshots/fullscreen-landscape.png" width="600" alt="Fullscreen speed readout in landscape">
+
+## Download
+
+Get `SoundRadar-<version>.apk` from the [latest release](https://github.com/J4nh/SoundRadar/releases/latest)
+and open it on your phone. Android asks you to allow installing apps from your browser or file
+manager the first time. Requires Android 7.0 or newer.
 
 ## How to use
 
@@ -103,6 +108,10 @@ Requirements: Android Studio (with its bundled JDK) and the Android SDK.
 ./gradlew testDebugUnitTest    # run unit tests
 ./gradlew installDebug         # install on a connected phone
 ```
+
+`./gradlew assembleRelease` signs the APK only if a `keystore.properties` file (gitignored) with
+`storeFile`, `storePassword`, `keyAlias` and `keyPassword` exists in the project root; otherwise
+the release APK is unsigned.
 
 Or open the project in Android Studio and press Run. The app needs microphone permission;
 minimum Android version is 7.0 (API 24).
